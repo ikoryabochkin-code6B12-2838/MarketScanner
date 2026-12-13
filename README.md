@@ -14,3 +14,6 @@
 
 ## Сборка
 Открой вкладку **Actions** в GitHub и запусти workflow **Build Android APK** через **Run workflow**. Готовый APK появится в Artifacts.
+
+
+Сборка использует Java и Kotlin JVM target 17.
